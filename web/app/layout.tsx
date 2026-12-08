@@ -1,15 +1,9 @@
 import type { Metadata, Viewport } from "next";
-import { Geist, Geist_Mono, Instrument_Serif } from "next/font/google";
+import { DM_Sans, Geist_Mono } from "next/font/google";
 import "./globals.css";
 
-const sans = Geist({ variable: "--font-sans", subsets: ["latin"] });
+const sans = DM_Sans({ variable: "--font-sans", subsets: ["latin"], axes: ["opsz"] });
 const mono = Geist_Mono({ variable: "--font-mono", subsets: ["latin"] });
-const serif = Instrument_Serif({
-  variable: "--font-serif",
-  subsets: ["latin"],
-  weight: "400",
-  style: ["normal", "italic"],
-});
 
 const title = "Veritas Labs · AI-speed audits, signed by senior auditors";
 const description =
@@ -21,11 +15,11 @@ export const metadata: Metadata = {
   openGraph: { title, description, type: "website" },
 };
 
-export const viewport: Viewport = { themeColor: "#F3F0E8" };
+export const viewport: Viewport = { themeColor: "#EAEAE7" };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en" className={`${sans.variable} ${mono.variable} ${serif.variable}`}>
+    <html lang="en" className={`${sans.variable} ${mono.variable}`}>
       <body>{children}</body>
     </html>
   );

@@ -109,7 +109,7 @@ export const COINS = ["USDC", "USDT", "BTC", "ETH"];
 export const FAQ = [
   { q: "Isn't an AI audit just a scanner with a logo?", a: "No. The engine produces candidates; it never produces findings. Every issue in your report was confirmed by a named senior auditor, and the hardest bugs, logic and economic attacks, come from people." },
   { q: "Does my code get sent to AI companies?", a: "Code is processed only through AI providers under zero-retention terms, or on self-hosted models for sensitive clients. We sign an NDA before we receive anything." },
-  { q: "Can I pay by card or bank transfer?", a: "No. We bill only in stablecoins (USDC, USDT) and major crypto. If you have never bought USDC, we'll point you to an exchange that works in your country." },
+  { q: "Can I pay by card or bank transfer?", a: "No. Invoices are issued in US dollars and paid in cryptocurrency through BitPay, our payment processor. The invoice shows the coins you can pay with. If you have never bought crypto, we'll point you to an exchange that works in your country." },
   { q: "Do you issue SOC 2 reports or ISO certificates?", a: "No. Those must be signed by licensed audit firms or accredited certification bodies. We get you ready, then hand you to a partner firm for the final sign-off." },
   { q: "Does an audit guarantee my protocol is safe?", a: "No audit can. It lowers risk within a defined scope, fixed by commit hash or system list. We tell you exactly what was and wasn't reviewed." },
   { q: "What does the free AI scan include?", a: "An automated pass over your repo with the top candidate issues, triaged by an auditor, within 48 hours. No commitment. If it finds real problems, we'll quote the full audit." },

@@ -1,0 +1,56 @@
+// Company details used by the footer and every legal page (Terms, Privacy,
+// Refunds, Company). BitPay checks that the registered business name on its
+// application matches the name on the website and in the terms, so fill these
+// in exactly as they appear on the trade licence.
+//
+// A production build on Vercel fails while any required field is empty (see
+// assertCompanyComplete), so placeholder legal pages can never go live.
+
+import { BRAND } from "./content";
+
+export const COMPANY = {
+  /** Registered legal name, exactly as on the trade licence, e.g. "Veritas Labs FZ-LLC". */
+  legalName: "",
+  /** Name the business trades under on this site. */
+  tradingName: BRAND,
+  /** Issuing authority / free zone and licence or registration number, e.g. "IFZA, licence no. 12345". */
+  registration: "",
+  /** Registered office address, one line. */
+  address: "",
+  /** Contact email, ideally on the company's own domain. */
+  email: "",
+  /** Optional phone number in international format. */
+  phone: "",
+  /** Law that governs the terms, e.g. "the laws of the Emirate of Dubai and the federal laws of the UAE". */
+  governingLaw: "",
+  /** Courts or arbitration seat for disputes, e.g. "the courts of Dubai". */
+  disputeForum: "",
+};
+
+export const LEGAL_UPDATED = "8 December 2026";
+
+export const LEGAL_LINKS = [
+  { href: "/terms", label: "Terms of Service" },
+  { href: "/privacy", label: "Privacy Policy" },
+  { href: "/refunds", label: "Refund & Cancellation Policy" },
+  { href: "/company", label: "Company details" },
+] as const;
+
+const REQUIRED = ["legalName", "registration", "address", "email", "governingLaw", "disputeForum"] as const;
+
+export function missingCompanyFields(): string[] {
+  return REQUIRED.filter((k) => !COMPANY[k].trim());
+}
+
+/** Shows a visible marker for a detail that is still missing (preview builds only). */
+export function co(key: keyof typeof COMPANY): string {
+  const v = COMPANY[key].trim();
+  return v || `[${key} to be confirmed]`;
+}
+
+export function assertCompanyComplete() {
+  const missing = missingCompanyFields();
+  if (missing.length && process.env.VERCEL_ENV === "production") {
+    throw new Error(`lib/legal.ts: company details missing (${missing.join(", ")}). Fill them in before deploying.`);
+  }
+}

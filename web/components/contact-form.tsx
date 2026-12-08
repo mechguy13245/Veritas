@@ -2,14 +2,15 @@
 
 import { useState, type FormEvent } from "react";
 import { TOPICS, type Topic } from "@/lib/content";
+import { COMPANY } from "@/lib/legal";
 import { useTopic } from "./topic";
 
 // Where requests go. Until a form backend exists, the form opens the visitor's
 // email app with the request filled in.
-const CONTACT_EMAIL = process.env.NEXT_PUBLIC_CONTACT_EMAIL ?? "";
+const CONTACT_EMAIL = process.env.NEXT_PUBLIC_CONTACT_EMAIL || COMPANY.email;
 
 export function ContactForm() {
-  const { topic, setTopic } = useTopic();
+  const { topic, setTopic, scope, setScope } = useTopic();
   const [note, setNote] = useState("We reply within one business day. NDA on request.");
   const [error, setError] = useState(false);
 
@@ -43,7 +44,7 @@ export function ContactForm() {
     <form className="form" onSubmit={submit} noValidate>
       <label>
         Your name
-        <input name="name" autoComplete="name" required />
+        <input id="contact-name" name="name" autoComplete="name" required />
       </label>
       <label>
         Work email
@@ -66,6 +67,8 @@ export function ContactForm() {
         <textarea
           name="scope"
           rows={4}
+          value={scope}
+          onChange={(e) => setScope(e.target.value)}
           placeholder="github.com/you/protocol · 2,400 lines of Solidity · launching 12 Feb"
         />
       </label>
