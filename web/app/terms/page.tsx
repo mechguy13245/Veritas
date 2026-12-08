@@ -17,8 +17,8 @@ export default function Terms() {
       intro={
         <p>
           These terms apply to every service {BRAND} provides and to the use of this website. &ldquo;{BRAND}&rdquo;,
-          &ldquo;we&rdquo; and &ldquo;us&rdquo; mean {co("legalName")}, registered with {co("registration")}, of{" "}
-          {co("address")}. &ldquo;You&rdquo; means the person or organisation that requests or buys our services.
+          &ldquo;we&rdquo; and &ldquo;us&rdquo; mean {co("legalName")}, a {co("registration")}, of{" "}
+          {co("address")}, which trades as {BRAND}. &ldquo;You&rdquo; means the person or organisation that requests or buys our services.
         </p>
       }
     >

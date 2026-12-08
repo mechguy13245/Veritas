@@ -17,8 +17,8 @@ export default function Privacy() {
         <p>
           This policy explains what personal data {co("legalName")} (&ldquo;{BRAND}&rdquo;, &ldquo;we&rdquo;)
           collects, why, who we share it with and what rights you have. We are the controller of the personal data
-          described here. We apply the UAE Personal Data Protection Law and, where it applies to you, the EU and UK
-          General Data Protection Regulation.
+          described here. We are a United States business. Where they apply to you, we also follow the EU and UK
+          General Data Protection Regulation and the UAE Personal Data Protection Law.
         </p>
       }
     >
@@ -108,8 +108,8 @@ export default function Privacy() {
         Depending on where you live, you can ask to access, correct, delete or export your personal data, to restrict
         or object to how we use it, and to withdraw consent at any time. Email{" "}
         <a href={`mailto:${COMPANY.email}`}>{co("email")}</a>. We reply within 30 days and may need to verify your
-        identity. You can also complain to your data protection authority, such as the UAE Data Office, or the
-        supervisory authority in your EU or UK country.
+        identity. You can also complain to your data protection authority, such as the supervisory authority in
+        your EU or UK country or the UAE Data Office.
       </p>
 
       <h2>9. Children</h2>

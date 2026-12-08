@@ -13,7 +13,7 @@ export default function Company() {
   const rows: [string, React.ReactNode][] = [
     ["Legal name", co("legalName")],
     ["Trading name", COMPANY.tradingName],
-    ["Registration", co("registration")],
+    ["Entity", co("registration")],
     ["Registered address", co("address")],
     ["Email", <a key="e" href={`mailto:${COMPANY.email}`}>{co("email")}</a>],
     ...(COMPANY.phone ? ([["Phone", COMPANY.phone]] as [string, React.ReactNode][]) : []),

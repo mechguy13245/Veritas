@@ -10,21 +10,21 @@ import { BRAND } from "./content";
 
 export const COMPANY = {
   /** Registered legal name, exactly as on the trade licence, e.g. "Veritas Labs FZ-LLC". */
-  legalName: "",
+  legalName: "Helion Studio LLC",
   /** Name the business trades under on this site. */
   tradingName: BRAND,
-  /** Issuing authority / free zone and licence or registration number, e.g. "IFZA, licence no. 12345". */
-  registration: "",
+  /** Entity type and where it is registered. */
+  registration: "Wyoming limited liability company, United States",
   /** Registered office address, one line. */
-  address: "",
+  address: "30 N Gould St Ste R, Sheridan, WY 82801, United States",
   /** Contact email, ideally on the company's own domain. */
-  email: "",
+  email: "team@helion.agency",
   /** Optional phone number in international format. */
   phone: "",
   /** Law that governs the terms, e.g. "the laws of the Emirate of Dubai and the federal laws of the UAE". */
-  governingLaw: "",
+  governingLaw: "the laws of the State of Wyoming and applicable United States federal law",
   /** Courts or arbitration seat for disputes, e.g. "the courts of Dubai". */
-  disputeForum: "",
+  disputeForum: "the state and federal courts located in Wyoming, United States",
 };
 
 export const LEGAL_UPDATED = "8 December 2026";
