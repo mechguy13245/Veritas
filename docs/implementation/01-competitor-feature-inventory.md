@@ -44,8 +44,8 @@ The closest reference design: published architecture, prices and honest recall n
 | 1.21 | Web app | F-SUR-02 | R2 | Client portal (Next.js) |
 | 1.22 | GitHub scan of public repos without installing an app | F-SUR-01, F-INT-01 | R1 / R3 | R1: `vx audit <public-url>`; R3: same via web and API |
 | 1.23 | REST API with JSON or PDF output | F-SUR-04 | R3 | Public API with API keys; JSON, SARIF, PDF |
-| 1.24 | GitHub Actions and GitLab CI | F-INT-03 | R3 | `veritas/scan-action` and a GitLab CI template |
-| 1.25 | MCP integration | F-SUR-05 | R3 | `@veritas/mcp` server: start scans, fetch findings |
+| 1.24 | GitHub Actions and GitLab CI | F-INT-03 | R3 | `sealbyte/scan-action` and a GitLab CI template |
+| 1.25 | MCP integration | F-SUR-05 | R3 | `@sealbyte/mcp` server: start scans, fetch findings |
 | 1.26 | Claude Code plugin (upload, scan, pull findings into the session) | F-SUR-06 | R3 | Claude Code plugin wrapping the MCP server |
 | 1.27 | Team Mode | F-SUR-07 | R2 | Organizations, roles and seats in the portal |
 | 1.28 | Report delivered by email | F-NOT-01 | R1 | Email at key stages and on completion |
@@ -67,7 +67,7 @@ The closest reference design: published architecture, prices and honest recall n
 | 2.2 | Working PoC exploit attempted per finding | F-VAL-03 | R1 | PoC for every High/Critical (Medium too in `deep`) |
 | 2.3 | Suggested patch per finding | F-OUT-03 | R1 | Patch diff per confirmed finding; checked by re-running the PoC (it must fail) |
 | 2.4 | PR scans and full-repo scans | F-INT-01, F-RUN-01 | R1 / R3 | Full repo R1; PR diff mode R3 |
-| 2.5 | GitHub app reviewing every PR | F-INT-01 | R3 | Veritas GitHub App |
+| 2.5 | GitHub app reviewing every PR | F-INT-01 | R3 | SealByte GitHub App |
 | 2.6 | CLI | F-SUR-01 | R1 | `vx` |
 | 2.7 | Web app | F-SUR-02 | R2 | Portal |
 | 2.8 | MCP integration for coding agents | F-SUR-05 | R3 | MCP server |

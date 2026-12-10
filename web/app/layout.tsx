@@ -5,7 +5,7 @@ import "./globals.css";
 const sans = DM_Sans({ variable: "--font-sans", subsets: ["latin"], axes: ["opsz"] });
 const mono = Geist_Mono({ variable: "--font-mono", subsets: ["latin"] });
 
-const title = "Veritas Labs · AI-speed audits, signed by senior auditors";
+const title = "SealByte · AI-speed audits, signed by senior auditors";
 const description =
   "Smart contract, security, AI-system and compliance audits. AI does the evidence work, senior auditors sign every finding. Days, not weeks. Paid in USDC or USDT.";
 

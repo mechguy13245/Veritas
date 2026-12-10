@@ -1,4 +1,4 @@
-# AI Audit Firm (working name: Veritas Labs, to be confirmed)
+# AI Audit Firm — SealByte
 
 An AI-first audit firm: smart contracts and blockchain first, then cybersecurity, AI-system audits and compliance readiness. The AI engine does most of the evidence gathering and first-draft findings, and a senior human auditor signs every report. Clients pay only in stablecoins or major crypto.
 

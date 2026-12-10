@@ -1,7 +1,7 @@
 // All landing-page copy and prices. Prices come from the business plan
 // (docs/business-plan.md, "Pricing"): the lower end of each proposed range.
 
-export const BRAND = "Veritas Labs";
+export const BRAND = "SealByte";
 
 export const TOPICS = [
   "Free 48-hour AI scan",

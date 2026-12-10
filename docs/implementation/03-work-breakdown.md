@@ -225,7 +225,7 @@ R1 does not fit one person in 8 weeks. **Decision for the founder:** hire the AI
 |---|---|---|---|
 | E17.1 | GitHub App (install, repo selection, webhook → PR run with diff scope + memory context, PR comments, human-triage option) | 5 | F-INT-01 |
 | E17.2 | GitLab merge-request integration | 3 | F-INT-02 |
-| E17.3 | `veritas/scan-action` + GitLab CI template, SARIF upload | 1.5 | F-INT-03 |
+| E17.3 | `sealbyte/scan-action` + GitLab CI template, SARIF upload | 1.5 | F-INT-03 |
 | E17.4 | Required check / merge gating on `verified` High/Critical | 1 | F-INT-04 |
 | E17.5 | Upgrade and dependency-change review (storage layout diff, behaviour diff, PoC/invariant re-run) | 3.5 | F-DET-08 |
 
@@ -235,7 +235,7 @@ R1 does not fit one person in 8 weeks. **Decision for the founder:** hire the AI
 |---|---|---|---|
 | E18.1 | Public REST API + OpenAPI + API keys | 3 | F-SUR-04 |
 | E18.2 | Signed webhooks | 1 | F-NOT-02 |
-| E18.3 | MCP server `@veritas/mcp` | 2 | F-SUR-05 |
+| E18.3 | MCP server `@sealbyte/mcp` | 2 | F-SUR-05 |
 | E18.4 | Claude Code / Codex / Copilot plugins | 1.5 | F-SUR-06 |
 | E18.5 | VS Code extension | 2 | F-SUR-09 |
 | E18.6 | Third-party findings import (SARIF/JSON adapters) into dedupe/judge | 1.5 | F-DET-07 (R3) |

@@ -9,7 +9,7 @@
 import { BRAND } from "./content";
 
 export const COMPANY = {
-  /** Registered legal name, exactly as on the trade licence, e.g. "Veritas Labs FZ-LLC". */
+  /** Registered legal name, exactly as on the trade licence, e.g. "SealByte FZ-LLC". */
   legalName: "Helion Studio LLC",
   /** Name the business trades under on this site. */
   tradingName: BRAND,

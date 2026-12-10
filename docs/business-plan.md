@@ -4,7 +4,7 @@ _Source: [Claude doc](https://claude.ai/artifact/KQR7L5HAKuSScejwMpQ5Sw), 2026-1
 
 ## Executive summary
 
-The firm is an AI-first audit house, working name **Veritas Labs** (to be confirmed). It audits smart contracts, blockchain systems, cybersecurity, AI systems and compliance programs. Each engagement finishes in days instead of weeks, and a senior human auditor signs every report. Clients pay only in stablecoins (USDC or USDT) or major crypto.
+The firm is an AI-first audit house, **SealByte** (sealbyte.org). It audits smart contracts, blockchain systems, cybersecurity, AI systems and compliance programs. Each engagement finishes in days instead of weeks, and a senior human auditor signs every report. Clients pay only in stablecoins (USDC or USDT) or major crypto.
 
 - **Positioning:** a premium firm that combines AI speed with senior-auditor rigor. AI handles 60–80% of evidence gathering, code scanning and first-draft findings. Senior specialists own judgment, exploit validation and sign-off. Clients get a faster, deeper result at a price below the top-tier firms.
 - **Why crypto-only works:** the core clients are crypto-native and already hold treasury in stablecoins. They are Web3 protocols, exchanges, VASPs, fintechs and global tech firms. Crypto billing settles instantly, has no chargebacks and works across borders. It also signals that the firm understands the industry it audits.

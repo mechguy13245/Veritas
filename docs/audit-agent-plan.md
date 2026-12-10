@@ -315,7 +315,7 @@ The schema is compatible with Claude structured outputs: `additionalProperties: 
 ```json
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://veritas.example/schemas/vx-findings-1.json",
+  "$id": "https://sealbyte.org/schemas/vx-findings-1.json",
   "type": "object",
   "additionalProperties": false,
   "required": ["schema_version", "run", "findings"],

@@ -326,9 +326,9 @@ _From:_ Cantina 6.17; Sherlock 4.9
 
 **F-SUR-04** · Public REST API · **R3** · E18 — _From:_ AuditAgent 1.23. API keys, start run, status, findings (JSON/SARIF/PDF), webhooks. **Done when:** OpenAPI spec published; used by the GitHub App.
 
-**F-SUR-05** · MCP server · **R3** · E18 — _From:_ V12 2.8; AuditAgent 1.25; Cantina 6.4; CertiK 7.8. `@veritas/mcp`: `start_scan`, `get_status`, `list_findings`, `get_finding`. **Done when:** works in Claude Code, Codex and Cursor.
+**F-SUR-05** · MCP server · **R3** · E18 — _From:_ V12 2.8; AuditAgent 1.25; Cantina 6.4; CertiK 7.8. `@sealbyte/mcp`: `start_scan`, `get_status`, `list_findings`, `get_finding`. **Done when:** works in Claude Code, Codex and Cursor.
 
-**F-SUR-06** · Claude Code / Codex / Copilot CLI plugins · **R3** · E18 — _From:_ AuditAgent 1.26; Cantina 6.4. Plugin wrapping the MCP server + a `/veritas-scan` command. **Done when:** published to the plugin marketplaces.
+**F-SUR-06** · Claude Code / Codex / Copilot CLI plugins · **R3** · E18 — _From:_ AuditAgent 1.26; Cantina 6.4. Plugin wrapping the MCP server + a `/sealbyte-scan` command. **Done when:** published to the plugin marketplaces.
 
 **F-SUR-07** · Team mode · **R2** · E16 — _From:_ AuditAgent 1.27. Orgs, roles (owner, dev, viewer), seats. **Done when:** two-person client team uses it.
 
@@ -342,7 +342,7 @@ _From:_ Cantina 6.17; Sherlock 4.9
 
 **F-INT-02** · GitLab integration · **R3** · E17 — _From:_ Octane 3.1; AuditAgent 1.24. Same as F-INT-01 for merge requests. **Done when:** works on one GitLab client.
 
-**F-INT-03** · GitHub Actions / GitLab CI templates · **R3** · E17 — _From:_ AuditAgent 1.24; Olympix 8.16; CertiK 7.5. `veritas/scan-action` calling the API; uploads SARIF. **Done when:** published.
+**F-INT-03** · GitHub Actions / GitLab CI templates · **R3** · E17 — _From:_ AuditAgent 1.24; Olympix 8.16; CertiK 7.5. `sealbyte/scan-action` calling the API; uploads SARIF. **Done when:** published.
 
 **F-INT-04** · Merge gating · **R3** · E17 — _From:_ Olympix 8.17; Almanax 5.2. Required status check fails only on `verified` High/Critical; PoC attached. **Done when:** blocks a seeded vulnerable PR in a test repo.
 

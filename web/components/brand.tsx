@@ -38,7 +38,7 @@ export function Mark({ className = "mark" }: { className?: string }) {
 }
 
 export function Wordmark() {
-  const [a, b] = BRAND.split(" ");
+  const [, a, b] = BRAND.match(/^(\S[^A-Z\s]*)\s?(.*)$/) ?? ["", BRAND, ""];
   return (
     <span className="wordmark">
       <span>{a}</span>
