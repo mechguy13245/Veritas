@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, type FormEvent } from "react";
+import { flushSync } from "react-dom";
 import { useTopic } from "./topic";
 
 /** Hero form: a repo link starts a free AI scan request in the contact form. */
@@ -16,8 +17,12 @@ export function HeroScan() {
       setError(true);
       return;
     }
-    setTopic("Free 48-hour AI scan");
-    setScope(v);
+    // Render the prefilled form now, so it is on the page to scroll to and
+    // focus, even if it was showing a sent confirmation.
+    flushSync(() => {
+      setTopic("Free 48-hour AI scan");
+      setScope(v);
+    });
     setRepo("");
     setError(false);
     const name = document.getElementById("contact-name");

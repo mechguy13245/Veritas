@@ -1371,6 +1371,10 @@ code {
 .form .btn {
   height: 42px;
 }
+.form .btn:disabled {
+  cursor: progress;
+  opacity: 0.72;
+}
 .form-note {
   font-size: 11px;
   color: var(--text-2);
@@ -1381,6 +1385,37 @@ code {
 .form-note.is-error {
   color: var(--err);
   font-weight: 500;
+}
+.form-note a {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.form-done {
+  padding: 24px;
+  border: 1px solid var(--rule);
+  background: rgba(255, 255, 255, 0.6);
+}
+.form-done h3 {
+  font-size: 18px;
+  font-weight: 500;
+}
+.form-done p {
+  margin-top: 8px;
+  font-size: 14px;
+  color: var(--text-2);
+  line-height: 1.65;
+}
+.form-done strong {
+  font-weight: 500;
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+.form-done .text-link {
+  padding: 0;
+  background: none;
+  border-width: 0 0 1px;
+  border-radius: 0;
+  cursor: pointer;
 }
 
 /* Footer */
