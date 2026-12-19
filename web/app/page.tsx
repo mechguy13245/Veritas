@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { APP_FEATURES, APP_PLANS, APP_URL } from "@/lib/app-plans";
 import { AuditCard } from "@/components/audit-card";
 import { Mark, Wordmark } from "@/components/brand";
 import { SiteFooter } from "@/components/site-footer";
@@ -48,9 +49,9 @@ export default function Home() {
             <li><a href="#faq">FAQ</a></li>
           </ul>
         </nav>
-        <TopicLink topic="Smart contract audit" className="btn btn-nav">
-          Get a quote
-        </TopicLink>
+        <a href="#pricing" className="btn btn-nav">
+          App plans
+        </a>
       </header>
 
       <main id="main">
@@ -182,15 +183,57 @@ export default function Home() {
           </div>
         </section>
 
-        {/* Pricing */}
-        <section id="pricing" className="sec">
+        {/* App subscriptions */}
+        <section id="pricing" className="sec app-pricing" aria-labelledby="app-pricing-heading">
+          <div className="wrap">
+            <div className="sec-head">
+              <p className="kicker">SealByte app · Pricing</p>
+              <h2 id="app-pricing-heading">
+                A workspace for <span className="muted">release reviews</span>
+              </h2>
+              <p className="lede">Planned monthly subscriptions for reviewing evidence with your team.</p>
+            </div>
+            <div className="app-plan-notice">
+              <h3>Checkout is not available yet</h3>
+              <p>
+                Prices are in US dollars per month. Subscriptions are planned; the current workspace remains
+                available without a paid plan. Plan allowances will be published before checkout opens.
+              </p>
+            </div>
+            <div className="packages app-packages">
+              {APP_PLANS.map((plan) => (
+                <article key={plan.name} className="pkg">
+                  <p className="app-plan-status">Planned subscription</p>
+                  <h3>{plan.name}</h3>
+                  <p className="pkg-for">{plan.audience}</p>
+                  <p className="price">${plan.price} <span>USD / month</span></p>
+                </article>
+              ))}
+            </div>
+            <div className="app-plan-workspace">
+              <h3>Explore the current workspace</h3>
+              <p>These review tools are available now, before subscriptions launch.</p>
+              <ul>{APP_FEATURES.map((feature) => <li key={feature}>{feature}</li>)}</ul>
+              <div className="app-plan-links">
+                <a className="btn" href={`${APP_URL}/#plans`}>View plans in the app →</a>
+                <a className="text-link" href="#service-pricing">Professional audit pricing →</a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Professional service pricing */}
+        <section id="service-pricing" className="sec">
           <div className="wrap">
             <Reveal className="sec-head">
-              <p className="kicker">Pricing</p>
+              <p className="kicker">Professional services · Pricing</p>
               <h2>
                 Fixed fees. Quoted in <span className="muted">dollars</span>
               </h2>
-              <p className="lede">Packages bundle what launches and licence applications actually ask for.</p>
+              <p className="lede">
+                Professional engagements are quoted separately from app subscriptions. Packages bundle what
+                launches and licence applications actually ask for.
+              </p>
             </Reveal>
             <div className="packages">
               {PACKAGES.map((p, i) => (
@@ -248,7 +291,7 @@ export default function Home() {
                 </p>
               </div>
               <div className="access-copy">
-                <p className="kicker">Payment</p>
+                <p className="kicker">Professional services · Payment</p>
                 <h2>
                   Paid the way your <span className="muted">treasury</span> already works
                 </h2>

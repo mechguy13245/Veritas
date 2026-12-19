@@ -40,7 +40,8 @@ export function SiteFooter() {
         </div>
         <div className="foot-bottom">
           <p className="fine">
-            Payments are processed by BitPay. Prices are quoted and invoiced in US dollars and paid in cryptocurrency.
+            Professional service payments are processed by BitPay. Engagements are quoted and invoiced in US dollars
+            and paid in cryptocurrency. App subscriptions are planned; app checkout is not available yet.
             Security audits, penetration tests and readiness reviews are professional services, not statutory audits,
             and are not a guarantee of security.
           </p>

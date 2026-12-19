@@ -19,7 +19,7 @@ export default function Company() {
     ["Email", <a key="e" href={`mailto:${COMPANY.email}`}>{co("email")}</a>],
     ...(COMPANY.phone ? ([["Phone", COMPANY.phone]] as [string, React.ReactNode][]) : []),
     ["What we sell", "Security audits, penetration tests, AI system audits and compliance readiness reviews (professional services)"],
-    ["Prices", <Link key="p" href="/#pricing">Listed on our pricing section, in US dollars, from {PRICES[0].from}</Link>],
+    ["Service prices", <Link key="p" href="/#service-pricing">Listed on our professional service pricing section, in US dollars, from {PRICES[0].from}</Link>],
     ["Payment", "Cryptocurrency only, processed by BitPay"],
   ];
   return (
