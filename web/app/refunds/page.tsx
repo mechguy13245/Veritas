@@ -5,6 +5,7 @@ import { BRAND } from "@/lib/content";
 import { COMPANY, co } from "@/lib/legal";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/refunds" },
   title: `Refund & Cancellation Policy · ${BRAND}`,
   description: `When ${BRAND} refunds fees, and how cryptocurrency refunds are paid through BitPay.`,
 };

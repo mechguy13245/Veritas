@@ -31,6 +31,8 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 
 ## Deploy on Vercel
 
+This landing site is deployed to the existing `veritas-labs` Vercel project at `https://www.sealbyte.org`. Its canonical URLs and sitemap use the verified public origin in `lib/site.ts`. The sitemap lists only the five public landing and legal pages; the separate SealByte app is not included. `/robots.txt` allows public crawling and points to that sitemap. If public pages or the domain change, update this explicit list and verify the production HTTP responses after deployment.
+
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.

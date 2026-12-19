@@ -5,6 +5,7 @@ import { BRAND, PRICES } from "@/lib/content";
 import { COMPANY, co } from "@/lib/legal";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/company" },
   title: `Company details · ${BRAND}`,
   description: `Legal entity, registration and contact details for ${BRAND}.`,
 };

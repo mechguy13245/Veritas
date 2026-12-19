@@ -4,6 +4,7 @@ import { BRAND } from "@/lib/content";
 import { COMPANY, co } from "@/lib/legal";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/privacy" },
   title: `Privacy Policy · ${BRAND}`,
   description: `How ${BRAND} collects, uses and protects personal data.`,
 };

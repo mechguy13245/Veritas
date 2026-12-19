@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { AuditCard } from "@/components/audit-card";
 import { Mark, Wordmark } from "@/components/brand";
 import { SiteFooter } from "@/components/site-footer";
@@ -22,6 +23,10 @@ import {
 } from "@/lib/content";
 
 const pad = (n: number) => String(n + 1).padStart(2, "0");
+
+export const metadata: Metadata = {
+  alternates: { canonical: "/" },
+};
 
 export default function Home() {
   return (
