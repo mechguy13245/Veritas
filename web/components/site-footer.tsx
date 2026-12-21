@@ -8,6 +8,24 @@ export function SiteFooter() {
   return (
     <footer className="foot">
       <div className="wrap">
+        <section className="audit-resources" aria-labelledby="audit-resources-title">
+          <div>
+            <h2 id="audit-resources-title">Smart contract and AI security audits</h2>
+            <p>SealByte’s senior auditors check automated findings, review the code and verify fixes. A second auditor reviews the report before sign-off.</p>
+          </div>
+          <div>
+            <h3>Plan an audit</h3>
+            <Link href="/#services">Systems and contracts in scope</Link>
+            <Link href="/#process">How the audit works</Link>
+            <Link href="/#contact">Request an audit quote</Link>
+          </div>
+          <div>
+            <h3>Pricing and questions</h3>
+            <Link href="/#service-pricing">Professional audit fees</Link>
+            <Link href="/#pricing">SealByte app plans</Link>
+            <Link href="/#faq">Audit questions and answers</Link>
+          </div>
+        </section>
         <div className="foot-top">
           <div className="foot-co">
             <Link className="brand brand-sm" href="/" aria-label={`${BRAND} home`}>
