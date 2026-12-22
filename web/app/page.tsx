@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import { APP_FEATURES, APP_PLANS, APP_URL } from "@/lib/app-plans";
 import { AuditCard } from "@/components/audit-card";
@@ -136,6 +137,7 @@ export default function Home() {
                 Five steps. <span className="muted">One</span> fixed fee
               </h2>
             </Reveal>
+            <p><Link href="/guides/security-audit-scope-checklist">Prepare an audit scope brief</Link></p>
             <ol className="grid grid-5">
               {STEPS.map((s, i) => (
                 <li key={s.title}>

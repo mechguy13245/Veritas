@@ -15,7 +15,7 @@ export function SiteFooter() {
           </div>
           <div>
             <h3>Plan an audit</h3>
-            <Link href="/#services">Systems and contracts in scope</Link>
+            <Link href="/guides/security-audit-scope-checklist">Security audit scope checklist</Link>
             <Link href="/#process">How the audit works</Link>
             <Link href="/#contact">Request an audit quote</Link>
           </div>
