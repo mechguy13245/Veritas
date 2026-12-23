@@ -50,8 +50,8 @@ export default function Home() {
             <li><a href="#faq">FAQ</a></li>
           </ul>
         </nav>
-        <a href="#pricing" className="btn btn-nav">
-          App plans
+        <a href={`${APP_URL}/#history`} className="btn btn-nav">
+          Open workspace
         </a>
       </header>
 
