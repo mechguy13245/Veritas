@@ -116,6 +116,7 @@ export function ContactForm() {
       setDetails({ name: request.name, email: request.email, company: request.organization });
       setScope("");
       setPrefill((p) => ({ ...p, scope: "" }));
+      window.dispatchEvent(new CustomEvent("helion:analytics", { detail: { event: "audit inquiry submitted" } }));
       setStatus({ kind: "sent", email: request.email });
     } else {
       flushSync(() => setStatus({ kind: "failed", message: result.message || FAILED, mailto: mailtoFor(request) }));

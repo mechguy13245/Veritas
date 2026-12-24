@@ -42,8 +42,10 @@ export default function Privacy() {
         </li>
         <li>
           <strong>Website.</strong> Our hosting provider records standard server logs (IP address, browser type,
-          pages requested and time) to run and secure the site. This website does not use advertising or
-          analytics cookies, and does not track you across other sites.
+          pages requested and time) to run and secure the site. We use PostHog to count visits and submitted
+          inquiries. A first-party cookie stores a random browser ID. You can{" "}
+          <a href="?analytics=off">disable analytics on this site</a> and{" "}
+          <a href="https://sealbyte-app.vercel.app/?analytics=off">disable analytics in the SealByte app</a>.
         </li>
       </ul>
 
