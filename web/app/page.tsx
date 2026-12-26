@@ -1,6 +1,8 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { APP_FEATURES, APP_PLANS, APP_URL } from "@/lib/app-plans";
+import { PricingCard } from "@/components/ui/pricing-card";
+import { PricingSection } from "@/components/ui/pricing-section";
 import { AuditCard } from "@/components/audit-card";
 import { Mark, Wordmark } from "@/components/brand";
 import { SiteFooter } from "@/components/site-footer";
@@ -202,15 +204,24 @@ export default function Home() {
                 available without a paid plan. Plan allowances will be published before checkout opens.
               </p>
             </div>
-            <div className="packages app-packages">
-              {APP_PLANS.map((plan) => (
-                <article key={plan.name} className="pkg">
-                  <p className="app-plan-status">Planned subscription</p>
-                  <h3>{plan.name}</h3>
-                  <p className="pkg-for">{plan.audience}</p>
-                  <p className="price">${plan.price} <span>USD / month</span></p>
-                </article>
-              ))}
+            <div className="app-plan-offers">
+              <PricingSection>
+                {APP_PLANS.map((plan) => (
+                  <PricingCard
+                    key={plan.name}
+                    name={plan.name}
+                    price={`$${plan.price}`}
+                    period="USD / month"
+                    description={plan.audience}
+                    badge={plan.name === "Business" ? "Recommended" : undefined}
+                    action={
+                      <a className={plan.name === "Business" ? "btn" : "btn btn-outline"} href={`${APP_URL}/#new`}>
+                        Open review workspace <span aria-hidden="true">→</span>
+                      </a>
+                    }
+                  />
+                ))}
+              </PricingSection>
             </div>
             <div className="app-plan-workspace">
               <h3>Explore the current workspace</h3>

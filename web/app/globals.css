@@ -1083,14 +1083,6 @@ code {
   color: var(--text-2);
   line-height: 1.65;
 }
-.app-plan-status {
-  margin-bottom: 16px;
-  font-family: var(--mono);
-  font-size: 10px;
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
-  color: var(--text-2);
-}
 .app-plan-workspace {
   margin-top: 36px;
 }
@@ -1129,9 +1121,6 @@ code {
   grid-template-columns: repeat(3, 1fr);
   border: 1px solid var(--rule);
   border-radius: 2px;
-}
-.app-packages {
-  margin-top: 24px;
 }
 .pkg {
   padding: 32px 28px;
@@ -1858,4 +1847,33 @@ code {
   .audit-resources {
     grid-template-columns: 1fr;
   }
+}
+
+:root {
+  --pricing-ink: var(--ink);
+  --pricing-muted: var(--text-2);
+  --pricing-line: var(--rule);
+  --pricing-accent: var(--ink);
+  --pricing-wash: #eeeee9;
+  --pricing-surface: #fff;
+}
+
+.app-pricing .sec-head {
+  margin-inline: auto;
+  text-align: center;
+}
+.app-pricing .sec-head .lede {
+  margin-inline: auto;
+}
+.app-plan-offers {
+  margin-top: 24px;
+}
+
+.app-plan-offers .btn-outline {
+  border: 1px solid var(--rule-2);
+  background: transparent;
+  color: var(--ink);
+}
+.app-plan-offers .btn-outline:hover {
+  border-color: var(--ink);
 }
